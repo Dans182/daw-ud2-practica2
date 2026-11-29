@@ -6,7 +6,7 @@
  * @returns {number} Precio final con impuestos.
  */
 function calcularPrecioConImpuestos(precio, impuesto) {
-    return precio * (1 + impuesto / 100);
+return Number((precio * (1 + impuesto / 100)).toFixed(2));
 }
 
 /**
