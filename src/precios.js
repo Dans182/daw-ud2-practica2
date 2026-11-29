@@ -5,8 +5,13 @@
  * @param {number} impuesto - Porcentaje de impuestos (por ejemplo, 21).
  * @returns {number} Precio final con impuestos.
  */
+
 function calcularPrecioConImpuestos(precio, impuesto) {
-return Number((precio * (1 + impuesto / 100)).toFixed(2));
+    if (precio < 0 || impuesto < 0) {
+        throw new Error("El precio y el impuesto no pueden ser negativos");
+    }
+
+    return Number((precio * (1 + impuesto / 100)).toFixed(2));
 }
 
 /**
